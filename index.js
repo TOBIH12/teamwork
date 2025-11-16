@@ -32,3 +32,6 @@ app.use(cors());
 .catch((err) => console.error('Database connection error', err.stack));
 
   app.listen(PORT, () => console.log(`Server is runnung on port ${PORT}`))
+
+
+module.exports = app;
